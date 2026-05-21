@@ -1,0 +1,6 @@
+{
+  "name": "Garden Voice Automation",
+  "description": "An Android-style assistant for smart home automation using Voice commands (UDP and Firebase CLoud Sync).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

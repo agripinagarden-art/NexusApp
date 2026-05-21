@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom visual utilities for Garden Voice Automation */
+body {
+  background-color: #060913;
+  color: #dae2fd;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism panel styles */
+.glass-panel {
+  background: rgba(13, 19, 38, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(184, 195, 255, 0.1);
+}
+
+.glass-panel-glow-green {
+  background: rgba(13, 38, 25, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(78, 222, 163, 0.25);
+  box-shadow: 0 0 15px rgba(78, 222, 163, 0.1);
+}
+
+.glossy-card {
+  background: rgba(23, 31, 51, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon glow classes */
+.neon-glow-green {
+  text-shadow: 0 0 10px rgba(78, 222, 163, 0.6);
+}
+
+.neon-glow-blue {
+  text-shadow: 0 0 10px rgba(184, 195, 255, 0.6);
+}
+
+.neon-border-green {
+  box-shadow: 0 0 15px rgba(78, 222, 163, 0.25);
+  border-color: rgba(78, 222, 163, 0.4);
+}
+
+.neon-border-blue {
+  box-shadow: 0 0 15px rgba(184, 195, 255, 0.25);
+  border-color: rgba(184, 195, 255, 0.4);
+}
+
+/* Custom scrollbar adjustments */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(6, 9, 19, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 195, 255, 0.2);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(78, 222, 163, 0.5);
+}
+
+/* Wave animation elements for voice listening mode */
+@keyframes bar-grow {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.soundwave-bar {
+  animation: bar-grow 1s ease-in-out infinite;
+}
+
+/* Ambient glow background element */
+.bg-radar-glow {
+  background: radial-gradient(circle, rgba(78, 222, 163, 0.15) 0%, rgba(6, 9, 19, 0) 70%);
+}
